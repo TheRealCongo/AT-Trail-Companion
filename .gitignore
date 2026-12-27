@@ -1,0 +1,16 @@
+.gradle/
+build/
+app/build/
+local.properties
+keystore.properties
+*.jks
+data/raw/
+data/build/
+tools/style/node_modules/
+data/map/
+AT-Companion-*.apk
+.kotlin/
+backup/
+docs/UI-HANDOFF.md
+docs/screens/
+__pycache__/

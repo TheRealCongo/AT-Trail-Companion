@@ -1,0 +1,23 @@
+name = "at-companion-post"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+REPO = "TheRealCongo/AT-Trail-Companion"
+
+# Two reports a minute from one sender, twenty a minute from everybody together.
+[[ratelimits]]
+name = "EACH"
+namespace_id = "4201"
+
+  [ratelimits.simple]
+  limit = 2
+  period = 60
+
+[[ratelimits]]
+name = "ALL"
+namespace_id = "4202"
+
+  [ratelimits.simple]
+  limit = 20
+  period = 60
